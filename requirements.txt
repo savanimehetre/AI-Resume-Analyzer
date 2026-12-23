@@ -3,4 +3,5 @@ pypdf2
 scikit-learn
 pandas
 numpy
-plotlypip 
+matplotlib
+plotly
